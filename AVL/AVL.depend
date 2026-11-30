@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1764969039 source:c:\users\wagne\onedrive\documentos\disciplinas\graduação\estruturas de dados\aula 12 - Árvore avl\avl\avl.c
+	"avl.h"
+
+1764968944 c:\users\wagne\onedrive\documentos\disciplinas\graduação\estruturas de dados\aula 12 - Árvore avl\avl\avl.h
+	<stdio.h>
+	<stdlib.h>
+
+1796049560 source:c:\users\user\desktop\projetos\repogit\trabalhodearvore\avl\avl.c
+	"avl.h"
+
+1796048550 c:\users\user\desktop\projetos\repogit\trabalhodearvore\avl\avl.h
+	<stdio.h>
+	<stdlib.h>
+
+1796049711 source:c:\users\user\desktop\projetos\repogit\trabalhodearvore\avl\main.c
+	"avl.h"
+	<time.h>
+	<locale.h>
+
